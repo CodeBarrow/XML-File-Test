@@ -1,0 +1,128 @@
+<projects>
+
+	<project>
+		<id> 1 </id>
+
+		<name> Darlington Nuclear Refurbishment </name>
+
+		<owner> Ontario Power Generation </owner>
+
+		<contractors>
+			<contractor> Andritz Hydro Canada </contractor>
+			<contractor> Astaldi Canada </contractor>
+			<contractor> Banard-Pennecon JV </contractor>
+			<contractor> GE Energy </contractor>
+			<contractor> H.J O'Connell Construction </contractor>
+			<contractor> Valard Construction </contractor>
+			<contractor> Bird Construction </contractor>
+		</contractors>
+
+		<sector> Energy </sector>
+
+		<value> 12.8 billion </value>
+
+		<fundsource> Public </fundsource>
+
+		<province> Ontario </province>
+
+		<city> Clarington </city>
+	</project>
+
+
+	<project>
+		<id> 2 </id>
+
+		<name> TTC Vehicles Program </name>
+
+		<owner> Toronto Transit Commission </owner>
+
+		<sector> Transit </sector>
+
+		<value> 7.2 Billion </value>
+
+		<fundsource> Public </fundsource>
+
+		<province> Ontario </province>
+
+		<city> Toronto </city>
+	</project>
+
+
+	<project>
+		<id> 3 </id>
+
+		<name> Accelerated High-Speed Internet Program </name>
+
+		<owner> Ontario Ministry of Infrastructure </owner>
+
+		<contractors>
+			<contractor> Bell Canada </contractor>
+			<contractor> Bragg Communications </contractor>
+			<contractor> Cogeco Connexion </contractor>
+			<contractor> North Frontenac Telephone Company </contractor>
+			<contractor> Rogers Communications Canada Inc. </contractor>
+			<contractor> Xplore Inc.</contractor>
+			<contractor> Starlink </contractor>
+
+		</contractors>
+
+		<sector> Other </sector>
+
+		<value> 3.889 Billion </value>
+
+		<fundsource> Public </fundsource>
+
+		<province> Ontario </province>
+
+		<city> None </city>
+	</project>
+
+
+	<project>
+		<id> 4 </id>
+
+		<name> Iona Island Wastewater Treatment Plant </name>
+
+		<owner> Metro Vancouver </owner>
+
+		<sector> Other </sector>
+
+		<value> 10 Billion</value>
+
+		<fundsource> Public </fundsource>
+
+		<province> British Columbia </province>
+
+		<city> Richmond </city>
+	</project>
+
+
+	<project>
+		<id> 5 </id>
+
+		<name> Bruce Power Refurbishment </name>
+
+		<owner> Bruce Power </owner>
+
+		<contractors>
+			<contractor> AECOM </contractor>
+			<contractor> Aecon </contractor>
+			<contractor> AREVA NP </contractor>
+			<contractor> Framatome </contractor>
+			<contractor> AtkinsRealis </contractor>
+			<contractor> Black and McDonald </contractor>
+			<contractor> United Engineers and Constructors Inc. </contractor>
+
+		</contractors>
+
+		<sector> Energy </sector>
+
+		<value> 13 Billion </value>
+
+		<fundsource> Public </fundsource>
+
+		<province> Ontario </province>
+
+		<city> Tiverton </city>
+	</project>
+</projects>
